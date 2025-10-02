@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  line-height: 1.6;
+  padding: 40px;
+}
+
+
+header {
+  background-color: #1e008a;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  font-style: italic;
+}
+
+
+header h1 {
+  margin-bottom: 10px;
+
+}
+
+
+nav {
+  background-color: #4a26cc;
+  padding: 20px 0;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline;
+  padding: 25px;
+}
+
+nav ul li a {
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+nav ul li a:hover {
+  padding: 10px 14px;
+  color: #ffffff;
+  border: 1px inset #4a26cc;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px 1px rgb(0 0 255 / 0.2);
+  transition: 1s;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  transition: 1s;
+}
+
+
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  background: #4a26cc;
+  padding: 0;
+}
+
+#banner {
+  background-color: rgb(255, 255, 255);
+  margin: 20px;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+#servicos {
+  background-color: rgb(255, 255, 255);
+  margin: 20px;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+#funcionamento {
+  background-color: rgb(255, 255, 255);
+  margin: 20px;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+fieldset {
+  border: 5px dashed #ffffff;
+}
+
+footer {
+  background-color: #1e008a;
+  color: #ffffff;
+  padding: 40px;
+  text-align: center;
+}
